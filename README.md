@@ -4,6 +4,10 @@ Un **faux** virus pour faire une blague à un proche. Il ne lit, n'envoie, ne mo
 
 ## Lancer (Windows)
 
+**Avec l'exe** : onglet **Actions** du dépôt, dernière exécution de « Construire l'exe », télécharger l'archive `darkfakevirus-windows`, la décompresser et lancer `darkfakevirus.exe`. Python n'est pas nécessaire.
+
+**Avec Python** :
+
 1. Installer [Python 3](https://www.python.org/downloads/) (tkinter est inclus).
 2. Double-cliquer sur `prank.pyw`.
 3. Répondre **Oui**, puis s'éloigner du PC (8 secondes avant que le piège soit armé).
